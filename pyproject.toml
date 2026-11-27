@@ -1,0 +1,20 @@
+﻿[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "takedown-kit"
+version = "2.1.0"
+description = "Automated Threat Intelligence, Infrastructure Pivoting & Abuse Report Generator"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Vitor Levy Santos" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+bypass = ["curl_cffi>=0.6.0"]
+
+[project.scripts]
+takedown-kit = "takedown_kit.cli:main"
